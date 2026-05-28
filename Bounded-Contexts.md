@@ -1,6 +1,3 @@
-```md
-# Bounded Contexts
-
 ## Context Map
 
 ```mermaid
