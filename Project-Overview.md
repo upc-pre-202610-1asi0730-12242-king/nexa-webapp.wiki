@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Product Vision
 
 Nexa is a cold-chain operations platform designed to coordinate internal B2B refrigerated commerce workflows.
