@@ -14,5 +14,5 @@
 </p>
 
 <p align="center">
-  Maintained by <strong>VulturesDevs</strong> · Nexa WebApp · 2026
+  Maintained by <strong>King Startup</strong> · Nexa WebApp · 2026
 </p>
