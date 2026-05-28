@@ -1,5 +1,3 @@
----
-
 <p align="center">
   <strong>Nexa WebApp Wiki</strong><br />
   Engineering documentation for the Nexa B2B SaaS web application.
