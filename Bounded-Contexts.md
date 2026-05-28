@@ -49,4 +49,3 @@ flowchart LR
 - Product organization
 - Refrigerated inventory classification
 - Product metadata management
-```
