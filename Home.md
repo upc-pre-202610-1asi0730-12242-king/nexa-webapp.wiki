@@ -1,5 +1,3 @@
-# Nexa Wiki
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/upc-pre-202610-1asi0730-12242-king/.github/main/assets/nexa-banner.svg" width="100%" />
 </p>
@@ -12,51 +10,39 @@ Operational and technical documentation for the Nexa cold-chain operations platf
 
 ---
 
-# Overview
+Welcome to the engineering wiki for **Nexa WebApp**, the frontend application of Nexa, a B2B SaaS platform designed to support cold chain operations.
 
-Nexa is an academic B2B software platform focused on refrigerated commerce coordination workflows.
+This Wiki centralizes the most important technical, product, and workflow documentation required to understand, maintain, and evolve the web application.
 
-The platform centralizes operational visibility across:
+## Purpose
 
-- Sales
-- Logistics
-- Warehouse
-- Invoicing
-- Catalog Management
+The purpose of this Wiki is to provide a single documentation space for:
 
----
+- Understanding the product scope of Nexa WebApp.
+- Explaining the frontend architecture and repository structure.
+- Documenting the main technologies used by the team.
+- Standardizing development, branching, commits, and pull request practices.
+- Supporting academic and engineering traceability.
 
-# Repository Structure
+## Quick Navigation
 
-| Repository | Purpose |
+| Area | Page |
 |---|---|
-| `nexa-webapp` | Main operational frontend application |
-| `nexa-website` | Public product landing website |
-| `nexa-platform` | Backend and platform planning |
-| `nexa-report` | Academic documentation and architecture report |
+| Product context | [Project Overview](Project-Overview) |
+| Scope definition | [Product Scope](Product-Scope) |
+| Frontend architecture | [Frontend Architecture](Frontend-Architecture) |
+| Repository organization | [Repository Structure](Repository-Structure) |
+| Technologies | [Main Technologies](Main-Technologies) |
+| Local setup | [Environment Setup](Environment-Setup) |
+| Git workflow | [Branching and Commits](Branching-and-Commits) |
+| Pull requests | [Pull Request Guidelines](Pull-Request-Guidelines) |
+| UI/UX standards | [UI/UX Guidelines](UI-UX-Guidelines) |
+| Quality and security | [Quality and Security](Quality-and-Security) |
 
----
+## Repository Role
 
-# Main Technologies
+`nexa-webapp` contains the frontend application used by operational users to interact with Nexa's core capabilities, including product catalog visibility, inventory monitoring, order management, and shipment tracking.
 
-| Layer | Technologies |
-|---|---|
-| Frontend | Vue 3, Vite, PrimeVue |
-| Backend Direction | ASP.NET Core |
-| Deployment Direction | Firebase |
-| Collaboration | GitHub |
+## Documentation Status
 
----
-
-# Wiki Navigation
-
-| Page | Description |
-|---|---|
-| Project Overview | Product and business overview |
-| Bounded Contexts | Domain and team distribution |
-| GitFlow Strategy | Branching model and releases |
-| Release Timeline | Evolution timeline |
-| Frontend Architecture | Vue structure and organization |
-| Fake API Structure | Mock API architecture |
-| Local Development Setup | Setup instructions |
-| Validation Evidence | CI/CD and quality evidence |
+This Wiki should be updated whenever the team changes architecture decisions, repository structure, development workflow, major dependencies, or product scope.
