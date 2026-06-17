@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/upc-pre-202610-1asi0730-12242-king/.github/main/assets/nexa-banner.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/upc-pre-202610-1asi0730-12242-king/nexa-platform/master/docs/assets/nexa-logo.svg" alt="Nexa Logo" width="200" />
 </p>
 
-<h1 align="center">Nexa Engineering Wiki</h1>
+<h1 align="center">Nexa Platform Engineering Wiki</h1>
 
 <p align="center">
-Operational and technical documentation for the Nexa cold-chain operations platform.
+Operational and technical documentation for the Nexa cold-chain operations platform backend.
 </p>
 
 ---
